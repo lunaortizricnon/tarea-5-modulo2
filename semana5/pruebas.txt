@@ -1,0 +1,8 @@
+1. Ruta /
+Al ingresar a esta ruta se muestra el mensaje “Servidor activo”, lo que indica que el servidor está funcionando correctamente.
+
+2. Ruta /saludo
+Al acceder a esta ruta el servidor responde “Hola comunidad”, mostrando una respuesta básica del sistema.
+
+3. Ruta /mensaje/juan
+Esta ruta recibe un parámetro en la URL y devuelve un saludo personalizado, en este caso “Hola juan”.

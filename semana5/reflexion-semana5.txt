@@ -1,0 +1,7 @@
+Las APIs pueden ayudar mucho a que una comunidad comparta información de forma más organizada 
+porque permiten que las personas envíen y reciban datos de manera más rápida. 
+Por ejemplo, se pueden usar para reportar problemas como daños en la vía o fallas en servicios sin necesidad de hacerlo en persona.
+También ayudan a que esa información llegue directamente a los administradores o personas encargadas.
+
+Además, todo queda más ordenado porque cada reporte se guarda y se puede revisar después. Esto evita confusiones y hace que la comunicación sea más clara entre todos.
+Las alertas también se pueden enviar más rápido a muchas personas al mismo tiempo. En general, las APIs hacen que la información fluya mejor y que la comunidad esté más conectada.
